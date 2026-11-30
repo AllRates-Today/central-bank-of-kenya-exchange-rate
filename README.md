@@ -32,30 +32,30 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-27 by Central Bank of Kenya — 21 rates. Updated 2026-11-27.</summary>
+<summary>Table as text: published 2026-11-30 by Central Bank of Kenya — 21 rates. Updated 2026-11-30.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | KES | reference | 35.43 |
-| AUD | KES | reference | 86.83 |
-| BIF | KES | reference | 0.043327556 |
-| CAD | KES | reference | 91.41 |
-| CHF | KES | reference | 156.06 |
+| AED | KES | reference | 35.42 |
+| AUD | KES | reference | 86.67 |
+| BIF | KES | reference | 0.043308792 |
+| CAD | KES | reference | 91.36 |
+| CHF | KES | reference | 155.77 |
 | CNY | KES | reference | 19.55 |
-| DKK | KES | reference | 19.11 |
-| EUR | KES | reference | 142.89 |
-| GBP | KES | reference | 170.82 |
-| HKD | KES | reference | 16.61 |
-| INR | KES | reference | 1.4 |
-| JPY | KES | reference | 0.8167 |
-| NOK | KES | reference | 13.38 |
-| RWF | KES | reference | 0.088105727 |
+| DKK | KES | reference | 19.06 |
+| EUR | KES | reference | 142.46 |
+| GBP | KES | reference | 170.69 |
+| HKD | KES | reference | 16.62 |
+| INR | KES | reference | 1.39 |
+| JPY | KES | reference | 0.8154 |
+| NOK | KES | reference | 13.33 |
+| RWF | KES | reference | 0.088028169 |
 | SAR | KES | reference | 34.68 |
-| SEK | KES | reference | 12.77 |
-| SGD | KES | reference | 100.99 |
-| TZS | KES | reference | 0.048402711 |
-| UGX | KES | reference | 0.030202356 |
-| USD | KES | reference | 130.14 |
+| SEK | KES | reference | 12.71 |
+| SGD | KES | reference | 100.84 |
+| TZS | KES | reference | 0.048567266 |
+| UGX | KES | reference | 0.030156815 |
+| USD | KES | reference | 130.11 |
 | ZAR | KES | reference | 7.48 |
 
 </details>
